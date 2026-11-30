@@ -491,7 +491,7 @@
       "id": 30,
       "name": "Ouellette",
       "colorIdx": 0,
-      "archived": false,
+      "archived": true,
       "type": "renovation",
       "tasks": [
         {
