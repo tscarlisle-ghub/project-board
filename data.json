@@ -1164,7 +1164,24 @@
         "CA": 0
       },
       "tasks": []
+    },
+    {
+      "id": 121,
+      "name": "Blalock",
+      "colorIdx": 0,
+      "archived": false,
+      "type": "renovation",
+      "staff": "Kat",
+      "lead": "TSC",
+      "designPercent": 0,
+      "phasePercents": {
+        "SD": 0,
+        "DD": 0,
+        "CD": 0,
+        "CA": 0
+      },
+      "tasks": []
     }
   ],
-  "nextId": 121
+  "nextId": 122
 }
