@@ -1118,7 +1118,7 @@
       "id": 104,
       "name": "Ivo Fernandez",
       "colorIdx": 0,
-      "archived": false,
+      "archived": true,
       "type": "new-construction",
       "staff": "Scott",
       "lead": "TSC",
