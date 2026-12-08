@@ -949,7 +949,7 @@
       "id": 71,
       "name": "Norwood - Vestavia",
       "colorIdx": 2,
-      "archived": false,
+      "archived": true,
       "type": "in-construction",
       "staff": "Kathleen",
       "designPercent": 0,
