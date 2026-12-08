@@ -535,7 +535,7 @@
       "id": 33,
       "name": "Casadaban - Magnolia",
       "colorIdx": 3,
-      "archived": false,
+      "archived": true,
       "type": "in-construction",
       "tasks": [
         {
