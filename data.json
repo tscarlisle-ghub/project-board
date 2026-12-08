@@ -711,7 +711,7 @@
       "id": 41,
       "name": "Casadaban - Payne Street",
       "colorIdx": 11,
-      "archived": false,
+      "archived": true,
       "type": "in-construction",
       "tasks": [],
       "staff": "Scott",
